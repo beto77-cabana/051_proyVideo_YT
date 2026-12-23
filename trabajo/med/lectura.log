@@ -1,0 +1,22 @@
+05:52:41 B arrival SG Saltar navegación Iniciar sesión 0:00 / 19:47 El Vuelo Más Largo De China. ¿Cómo Viven Los Pilotos 16 Horas
+05:52:41 B ready [1187.501, 0, 1, False, 'Español original', 'large']
+05:52:42 B init [1187.501, 0, 'ok']
+05:52:42 B start running
+05:52:43 B at 1.44 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 43 audio 17 stereo 856 pics 12 elapsed 2
+05:52:45 B at 2.97 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 89 audio 35 stereo 990 pics 24 elapsed 3
+05:52:52 B at 10.57 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 317 audio 124 stereo 2368 pics 85 elapsed 11
+05:53:27 B at 0 [0, True, False, 0, True, 'Español original', 1, False, 1] frames 1248 audio 488 stereo 321 pics 333 elapsed 45
+05:53:34 B interrupt SG Saltar navegación Iniciar sesión Botón de reproducción K Se ha producido un error. Actualiza la página o vuelve a intentarlo más tarde. Más información 0:41 / 19:47 El Vuelo Más Largo
+05:53:34 B END 41.127566 completed False frames 1248 audio 488 pics 333
+05:53:38 C arrival SG Saltar navegación Iniciar sesión 0:00 / 23:24 ¿Cómo Recorre Una Locomotora Miles De Kilómetros Sin Repostar
+05:53:38 C ready [1404.741, 0, 1, False, 'Español original', 'large']
+05:53:39 C init [1404.741, 0, 'ok']
+05:53:39 C start running
+05:53:40 C at 1.44 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 43 audio 17 stereo 808 pics 12 elapsed 2
+05:53:42 C at 3.0 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 90 audio 36 stereo 880 pics 25 elapsed 3
+05:53:50 C at 10.58 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 317 audio 124 stereo 2278 pics 85 elapsed 11
+05:54:24 C at 0 [0, True, False, 0, True, 'Español original', 1, False, 1] frames 1249 audio 488 stereo 315 pics 334 elapsed 45
+05:54:31 C interrupt SG Saltar navegación Iniciar sesión Botón de reproducción K Se ha producido un error. Actualiza la página o vuelve a intentarlo más tarde. Más información 0:41 / 23:24 ¿Cómo Recorre Una 
+05:54:31 C END 41.122388 completed False frames 1249 audio 488 pics 334
+05:54:35 D arrival SG Saltar navegación Iniciar sesión Inicia sesión para confirmar que no eres un bot De esta forma nos ayudas a
+05:54:35 D no playback

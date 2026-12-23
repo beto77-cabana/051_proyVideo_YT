@@ -1,0 +1,8 @@
+{
+ "duracion": 18,
+ "rotulos": [
+  {"tipo":"lugar","in":0.67,"out":4.48,"texto":"Esclusas de Gatún","pais":"Panamá","tam":0.89},
+  {"tipo":"mixto","in":8.1,"out":12.31,"texto":"min por cámara","prefijo":"≈","valor":8,"tam":0.88,"y":0.797},
+  {"tipo":"cifra","in":14.24,"out":17.93,"desde":0,"valor":26,"unidad":"metros","conteo":0.85,"tam":0.94}
+ ]
+}

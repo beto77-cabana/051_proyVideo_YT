@@ -1,0 +1,18 @@
+06:45:11 C arrival SG Saltar navegación Iniciar sesión Inicia sesión para confirmar que no eres un bot De esta forma nos ayudas a
+06:45:11 C no playback
+06:45:15 D arrival SG Saltar navegación Iniciar sesión 13:40 / 24:18 Un Hombre Pasó 133 Días Solo En Una Balsa En Medio Del Océan
+06:45:16 D ready [1458.861, 820, 1, False, 'Español original', 'large']
+06:45:16 D init [1458.861, 820, 'ok']
+06:45:16 D start running
+06:45:18 D at 821.43 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 43 audio 17 stereo 865 pics 12 elapsed 2
+06:45:19 D at 823.0 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 90 audio 36 stereo 996 pics 25 elapsed 3
+06:45:27 D at 830.59 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 318 audio 125 stereo 2346 pics 58 elapsed 11
+06:45:49 D END 849.574634 completed True frames 1001 audio 392 pics 103
+06:45:54 B arrival SG Saltar navegación Iniciar sesión 4:30 / 19:47 El Vuelo Más Largo De China. ¿Cómo Viven Los Pilotos 16 Horas
+06:45:54 B ready [1187.501, 270, 1, False, 'Español original', 'large']
+06:45:54 B init [1187.501, 270, 'ok']
+06:45:54 B start running
+06:45:56 B at 271.43 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 43 audio 17 stereo 864 pics 3 elapsed 2
+06:45:57 B at 272.95 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 88 audio 35 stereo 932 pics 6 elapsed 3
+06:46:05 B at 280.53 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 315 audio 124 stereo 2439 pics 22 elapsed 11
+06:46:28 B END 299.542797 completed True frames 998 audio 391 pics 159

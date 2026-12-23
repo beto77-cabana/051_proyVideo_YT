@@ -1,0 +1,74 @@
+06:48:26 C arrival SG Saltar navegación Iniciar sesión Inicia sesión para confirmar que no eres un bot De esta forma nos ayudas a
+06:48:26 C no playback
+06:48:30 A arrival SG Saltar navegación Iniciar sesión 1:39 / 18:58 ¿Cómo Sobrevivió Un Hombre 159 Días En Un Bote De Remos En Me
+06:48:30 A ready [1138.801, 99, 1, False, 'Español original', 'large']
+06:48:30 A init [1138.801, 99, 'ok']
+06:48:30 A start running
+06:48:32 A at 100.43 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 43 audio 17 stereo 888 pics 12 elapsed 2
+06:48:33 A at 101.97 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 89 audio 35 stereo 995 pics 24 elapsed 3
+06:48:41 A at 109.54 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 317 audio 124 stereo 2419 pics 85 elapsed 11
+06:49:08 A END 132.391865 completed True frames 1111 audio 435 pics 249
+06:49:12 D arrival SG Saltar navegación Iniciar sesión 23:44 / 24:18 Un Hombre Pasó 133 Días Solo En Una Balsa En Medio Del Océan
+06:49:12 D ready [1458.861, 1424, 1, False, 'Español original', 'large']
+06:49:12 D init [1458.861, 1424, 'ok']
+06:49:12 D start running
+06:49:14 D at 1425.44 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 43 audio 17 stereo 882 pics 12 elapsed 2
+06:49:15 D at 1426.96 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 89 audio 35 stereo 1030 pics 24 elapsed 3
+06:49:23 D at 1434.53 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 316 audio 124 stereo 2472 pics 85 elapsed 11
+06:49:47 D END 1457.422936 completed True frames 1043 audio 409 pics 279
+06:49:51 B arrival SG Saltar navegación Iniciar sesión 19:13 / 19:47 El Vuelo Más Largo De China. ¿Cómo Viven Los Pilotos 16 Hora
+06:49:52 B ready [1187.501, 1153, 1, False, 'Español original', 'large']
+06:49:52 B init [1187.501, 1153, 'ok']
+06:49:52 B start running
+06:49:53 B at 1154.43 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 43 audio 17 stereo 887 pics 3 elapsed 2
+06:49:55 B at 1155.96 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 89 audio 35 stereo 955 pics 6 elapsed 3
+06:50:03 B at 1163.55 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 316 audio 124 stereo 2505 pics 22 elapsed 11
+06:50:27 B END 1186.334881 completed True frames 1032 audio 404 pics 70
+06:50:31 C arrival SG Saltar navegación Iniciar sesión 22:50 / 23:24 ¿Cómo Recorre Una Locomotora Miles De Kilómetros Sin Reposta
+06:50:31 C ready [1404.741, 1370, 1, False, 'Español original', 'large']
+06:50:32 C init [1404.741, 1370, 'ok']
+06:50:32 C start running
+06:50:33 C at 1371.43 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 43 audio 17 stereo 869 pics 12 elapsed 2
+06:50:35 C at 1372.96 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 89 audio 35 stereo 1039 pics 24 elapsed 3
+06:50:42 C at 1380.58 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 317 audio 125 stereo 2456 pics 85 elapsed 11
+06:51:07 C END 1403.543526 completed True frames 1040 audio 408 pics 274
+06:51:11 A arrival SG Saltar navegación Iniciar sesión 18:24 / 18:58 ¿Cómo Sobrevivió Un Hombre 159 Días En Un Bote De Remos En M
+06:51:11 A ready [1138.801, 1104, 1, False, 'Español original', 'large']
+06:51:12 A init [1138.801, 1104, 'ok']
+06:51:12 A start running
+06:51:13 A at 1105.39 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 41 audio 17 stereo 831 pics 11 elapsed 2
+06:51:15 A at 1106.92 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 87 audio 35 stereo 1001 pics 24 elapsed 3
+06:51:22 A at 1114.5 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 314 audio 123 stereo 2426 pics 84 elapsed 11
+06:51:47 A END 1137.274074 completed True frames 1041 audio 408 pics 144
+06:51:51 A arrival SG Saltar navegación Iniciar sesión 8:01 / 18:58 ¿Cómo Sobrevivió Un Hombre 159 Días En Un Bote De Remos En Me
+06:51:51 A ready [1138.801, 481, 1, False, 'Español original', 'large']
+06:51:52 A init [1138.801, 481, 'ok']
+06:51:52 A start running
+06:51:53 A at 482.43 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 43 audio 17 stereo 900 pics 3 elapsed 2
+06:51:55 A at 483.96 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 89 audio 35 stereo 1024 pics 6 elapsed 3
+06:52:02 A at 491.55 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 317 audio 124 stereo 2471 pics 55 elapsed 11
+06:52:29 A END 514.410677 completed True frames 1116 audio 436 pics 231
+06:52:33 B arrival SG Saltar navegación Iniciar sesión 8:52 / 19:47 El Vuelo Más Largo De China. ¿Cómo Viven Los Pilotos 16 Horas
+06:52:34 B ready [1187.501, 532, 1, False, 'Español original', 'large']
+06:52:34 B init [1187.501, 532, 'ok']
+06:52:34 B start running
+06:52:35 B at 533.43 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 43 audio 17 stereo 944 pics 3 elapsed 2
+06:52:37 B at 534.96 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 89 audio 35 stereo 900 pics 6 elapsed 3
+06:52:45 B at 542.57 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 316 audio 124 stereo 2473 pics 25 elapsed 11
+06:53:11 B END 565.419474 completed True frames 1117 audio 437 pics 223
+06:53:15 C arrival SG Saltar navegación Iniciar sesión 3:04 / 23:24 ¿Cómo Recorre Una Locomotora Miles De Kilómetros Sin Repostar
+06:53:16 C ready [1404.741, 184, 1, False, 'Español original', 'large']
+06:53:16 C init [1404.741, 184, 'ok']
+06:53:16 C start running
+06:53:18 C at 185.43 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 43 audio 17 stereo 878 pics 12 elapsed 2
+06:53:19 C at 186.96 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 89 audio 35 stereo 908 pics 24 elapsed 3
+06:53:27 C at 194.58 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 318 audio 124 stereo 2504 pics 85 elapsed 11
+06:53:57 C END 221.30531 completed True frames 1230 audio 481 pics 239
+06:54:01 D arrival SG Saltar navegación Iniciar sesión 17:02 / 24:18 Un Hombre Pasó 133 Días Solo En Una Balsa En Medio Del Océan
+06:54:02 D ready [1458.861, 1022, 1, False, 'Español original', 'large']
+06:54:02 D init [1458.861, 1022, 'ok']
+06:54:02 D start running
+06:54:04 D at 1023.43 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 43 audio 17 stereo 908 pics 3 elapsed 2
+06:54:05 D at 1024.95 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 89 audio 35 stereo 1058 pics 6 elapsed 3
+06:54:13 D at 1032.53 [854, False, False, 4, False, 'Español original', 1, False, 1] frames 316 audio 124 stereo 2534 pics 22 elapsed 11
+06:54:43 D END 1059.106457 completed True frames 1227 audio 480 pics 82

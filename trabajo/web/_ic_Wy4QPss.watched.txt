@@ -1,0 +1,730 @@
+SG
+Saltar navegación
+Iniciar sesión
+Build with UOB
+uob.com.sg
+Learn more
+Patrocinado
+uob.com.sg
+0:03 / 0:30
+¿Cómo Recorre Una Locomotora Miles De Kilómetros Sin Repostar Ni Una Vez?
+IA
+Pulso de la Ciencia
+29,3 K suscriptores
+Suscribirse
+4,5 K
+1.626.360 visualizaciones  18 dic 2026
+Bajo el bastidor de una locomotora diésel de carga cuelga un tanque de veinte mil litros de gasóleo. A plena potencia esa máquina lo vaciaría en menos de un día, pero en el trabajo normal le alcanza para unos mil quinientos kilómetros. El video sigue un tanque lleno de un tren hipotético desde la estación hasta la siguiente recarga: adónde van los litros al arrancar, en la llanura, en la subida, en la bajada y en una larga espera.
+
+Se explican el acero sobre acero, la transmisión eléctrica en la que el diésel no está unido a las ruedas, el freno dinámico, el piloto automático que ahorra combustible y por qué el tanque no puede ser el doble de grande.
+
+Las cifras provienen de fabricantes, informes de ferrocarriles y agencias públicas. La autonomía con un tanque y parte de las comparaciones son cálculos y se presentan como estimaciones.
+
+Fuentes principales:
+Wabtec, datos técnicos de la locomotora ET44AC y de los sistemas Trip Optimizer y LOCOTROL
+Union Pacific, resultados anuales de 2023 y 2024, consumo y costo del combustible
+Association of American Railroads, eficiencia de combustible del transporte de carga
+Agencia de Protección Ambiental, reducción del ralentí de locomotoras
+Guinness World Records, el tren de carga más pesado, BHP, 2001
+Railway Age, pruebas del sistema LEADER y de locomotoras a gas natural licuado
+Agencia Internacional de Energía, informe sobre el futuro del ferrocarril
+Pulse of Science explora el funcionamiento de las locomotoras diésel-eléctricas, detallando cómo gestionan su consumo de combustible de 18.000 litros. El análisis revela cómo la tecnología de carga, la física ferroviaria y sistemas inteligentes como el Trip Optimizer permiten optimizar la eficiencia energética a lo largo de miles de kilómetros de trayecto.
+Resumen
+Transcripción
+
+Sigue la transcripción para no perderte nada.
+
+Mostrar transcripción
+Pulso de la Ciencia
+29,3 K suscriptores
+Vídeos
+Información
+👉
+Detalles del vídeo
+Fecha
+18 dic 2026
+Visualizaciones
+1.626.360
+Me gusta
+4569
+Cómo se ha hecho
+Creado con IA
+Mostrar menos
+
+Comentarios
+ 
+ 
+ 
+ 
+Transcripción
+Buscar en transcripción
+0:00
+0 segundos
+Bajo la locomotora de carga cuelga un gran tanque con 20,000 L de diésel a plena potencia. Esta locomotora diel
+0:07
+7 segundos
+consume casi 800 L porh. La reserva útil de este depósito a plena marcha no alcanzaría ni para un día. Aún así, con
+0:16
+16 segundos
+un solo repostaje, el diésel recorre unos 100 km. Cada tonelada de carga de su tren recorre unos 200 km con 1 L. La
+0:26
+26 segundos
+misma locomotora resulta ser una tragona y a la vez una de las formas más eficientes de transportar carga. Sigamos
+0:33
+33 segundos
+un tanque lleno desde el primer litro hasta el siguiente repostaje. El tren es hipotético, las cifras proceden de informes y cálculos basados en ellos. En
+0:42
+42 segundos
+el trayecto se verá a dónde van los litros en la subida, la bajada y las largas paradas. Veremos por qué el diésel de esta locomotora no está
+0:50
+50 segundos
+conectado a las ruedas y por qué los ferrocarriles no duplican el tamaño del tanque si una vez ya lo intentaron. El depósito cuelga bajo el bastidor entre
+0:59
+59 segundos
+los bogis delantero y trasero. Ocupa casi todo el espacio entre los bogis y por debajo apenas queda distancia hasta
+1:06
+1 minuto y 6 segundos
+los rieles. Tomemos la locomotora diésel eléctrica de carga ET4AC fabricada por Waptech. El depósito tiene
+1:14
+1 minuto y 14 segundos
+capacidad para 20,063 L. El fabricante considera aprovechables 18,170
+1:21
+1 minuto y 21 segundos
+L. Este será nuestro contador durante todo el recorrido. 18,000 L de gasóleo pesan alrededor de 15 toneladas. La
+1:30
+1 minuto y 30 segundos
+locomotora pesa casi 200 toneladas y desarrolla 4 caballos. Al inicio del trayecto, el combustible representa una
+1:38
+1 minuto y 38 segundos
+de cada 13 toneladas de la locomotora. A precios de 2024. Llenar el tanque cuesta alrededor de $,000. Para entender cuánto
+1:47
+1 minuto y 47 segundos
+combustible consume el ferrocarril basta con una sola empresa. La gran ferroviaria de carga Union Pacific publica cada año su consumo de
+1:56
+1 minuto y 56 segundos
+combustible. En 2024, Union Pacific quemó unos 3,500 millones de litros de diésel. Bastaría para llenar más de
+2:04
+2 minutos y 4 segundos
+190,000 depósitos como estos. Este año gastó casi 2,500 millones de dólares en combustible. Un año antes el diésel
+2:13
+2 minutos y 13 segundos
+costaba más y la factura rozaba los 2,900 m000000. La diferencia entre los 2 años superó los 400 m000000es dólar. Por
+2:22
+2 minutos y 22 segundos
+eso cada litro de combustible cuenta y los ferrocarriles los controlan con precisión. Según el fabricante, una
+2:29
+2 minutos y 29 segundos
+locomotora así consume más de 1 millón de litros al año. 18,000 L suenan como una reserva enorme, la verdad. Pero un
+2:37
+2 minutos y 37 segundos
+potente motor diésel puede vaciar ese depósito muy rápido. Esto se ve en los primeros minutos de marcha al arrancar el tren. En la estación, cientos de
+2:46
+2 minutos y 46 segundos
+vagones se alínean tras la locomotora diesésel. Según Union Pacific, un tren de carga promedio en Norteamérica pesa
+2:52
+2 minutos y 52 segundos
+alrededor de 3,200 toneladas. Los trenes de carga pesada con carbono o mineral pesan varias veces más. El maquinista no
+3:01
+3 minutos y 1 segundo
+tiene pedal del acelerador, sino una palanca de control con ocho posiciones.
+3:06
+3 minutos y 6 segundos
+En primera, el diésel apenas sube sus revoluciones. En octava, el diésel entrega toda la potencia que puede
+3:12
+3 minutos y 12 segundos
+alcanzar. Desde hace tiempo miden cuánto combustible gasta cada posición de marcha. En primera posición, una
+3:19
+3 minutos y 19 segundos
+locomotora de esta clase consume 70 L porh. En la cuarta posición, el consumo sube a unos 300 L porh y en la octava
+3:28
+3 minutos y 28 segundos
+llega casi a 800 L porh. El consumo aumenta por etapas, unos 400 L en la quinta y casi 600 en la séptima. Para el
+3:38
+3 minutos y 38 segundos
+maquinista, cada posición es como una marcha, solo que él no cambia engranajes, sino la potencia. La octava
+3:44
+3 minutos y 44 segundos
+posición consume más del 4% del tanque por hora. Un tren pesado arranca precisamente así. La palanca va
+3:51
+3 minutos y 51 segundos
+avanzando poco a poco hasta las últimas posiciones. Hay que mover y acelerar miles de toneladas y eso consume la
+3:59
+3 minutos y 59 segundos
+mayor parte del combustible. El indicador de combustible avanza más rápido que nunca en todo el trayecto. En octava posición el tanque habría durado
+4:07
+4 minutos y 7 segundos
+unas 23 horas sin parar. menos de un día recorrería mucho menos de 15 km antes de
+4:14
+4 minutos y 14 segundos
+repostar. En realidad, un tanque dura varios días de trabajo. Según normas de una gran red ferroviaria, un tanque
+4:21
+4 minutos y 21 segundos
+rinde 100 km. Para un tren ligero de contenedores, la cifra sube a casi 100 km. Para trenes pesados de mineral o
+4:30
+4 minutos y 30 segundos
+carbón, la norma es menor, cerca de 1450.
+4:34
+4 minutos y 34 segundos
+Los informes de Union Pacific dan una cifra similar, unos 100 km. Así, gran parte del trayecto la locomotora diésel
+4:43
+4 minutos y 43 segundos
+no va a plena potencia. Para saber dónde ahorra combustible hay que salir de la estación a Vía Llana. El tren gana velocidad y avanza por una amplia
+4:52
+4 minutos y 52 segundos
+llanura. [música] El maquinista baja la palanca a posiciones medias y el consumo cae varias veces. En la cuarta posición, 10
+4:59
+4 minutos y 59 segundos
+horas de recorrido consumen cerca de 3,000 [música] L. Solo es la sexta parte del tanque, aunque recorre cientos de kilómetros en esas horas. Miles de
+5:08
+5 minutos y 8 segundos
+toneladas ya avanzan. Mantener la velocidad es más fácil que aumentarla.
+5:13
+5 minutos y 13 segundos
+Aquí se aprovecha la principal ventaja del ferrocarril, la rueda de acero sobre el riel de acero. [música] El neumático del camión se aplasta y vuelve a su
+5:21
+5 minutos y 21 segundos
+forma una y otra vez bajo el peso. Esta compresión consume parte de la energía que debe reponerse con combustible. La
+5:28
+5 minutos y 28 segundos
+rueda de acero sometida a una carga enorme casi no se deforma. Los ingenieros expresan la diferencia con el coeficiente de rodadura. En acero sobre
+5:37
+5 minutos y 37 segundos
+acero, [música] el coeficiente ronda una milésima. En un neumático sobre asfalto, este coeficiente es hasta 10 veces
+5:44
+5 minutos y 44 segundos
+mayor. Por eso, en vía Llana, el vagón rueda fácilmente y mantener su velocidad consume poca energía. La Asociación
+5:52
+5 minutos y 52 segundos
+Ferroviaria Estadounidense calcula el ahorro por tonelada de carga. Según sus datos, 1 L basta para transportar una
+5:59
+5 minutos y 59 segundos
+tonelada de carga unos 200 km. [música] El tren consume entre tres y cuatro veces menos combustible por tonelada que
+6:07
+6 minutos y 7 segundos
+el camión. Un tren de carga reemplaza entre 300 y 500 camiones en carretera.
+6:12
+6 minutos y 12 segundos
+Si los camiones transportaran la carga de un tren, formarían una fila de cientos de vehículos. Cada uno de estos camiones necesita su propio conductor,
+6:21
+6 minutos y 21 segundos
+motor y depósito. Los ferrocarriles sacan cada año más rendimiento de cada litro. En el informe de CSX de 2015, 1
+6:30
+6 minutos y 30 segundos
+LRO llevó una tonelada de carga a lo largo de 200 km. En el informe de 2025 ya alrededor de 225.
+6:38
+6 minutos y 38 segundos
+Los trenes también pesan más y el peso medio de cada convoy aumenta año tras año. [música] Cuantas más toneladas arrastra la misma locomotora, menos
+6:48
+6 minutos y 48 segundos
+combustible usa por tonelada. De ahí la primera respuesta al enigma del depósito. La locomotora diesésel consume
+6:54
+6 minutos y 54 segundos
+muchos litros por hora, pero en una hora mueve miles de toneladas. Si repartimos el consumo entre la carga, transportar
+7:02
+7 minutos y 2 segundos
+cada tonelada sale muy barato. La facilidad de rodadura tiene su lado negativo. Cuesta detener un tren a toda
+7:09
+7 minutos y 9 segundos
+velocidad y cada aceleración vuelve a vaciar el depósito. Los maquinistas expertos llevan trenes pesados con suavidad, [música] evitando frenadas y
+7:17
+7 minutos y 17 segundos
+tirones. La segunda causa del ahorro está dentro de la locomotora diesésel.
+7:22
+7 minutos y 22 segundos
+Muchos creen que el diésel de una locomotora mueve las ruedas como el de un auto. [música] En una locomotora diésel de línea, el motor no está unido a las ruedas por ejes ni engranajes.
+7:31
+7 minutos y 31 segundos
+[música]
+7:32
+7 minutos y 32 segundos
+El motor diésel hace girar un generador enorme que produce electricidad. La corriente va por los cables a los motores de tracción situados junto a los
+7:41
+7 minutos y 41 segundos
+ejes. Esta locomotora tiene seis ejes, cada uno con su propio motor eléctrico.
+7:46
+7 minutos y 46 segundos
+Así que la locomotora diesel lleva consigo su propia pequeña central eléctrica. En esencia, lleva dos motores
+7:53
+7 minutos y 53 segundos
+uno tras otro. Primero el térmico y detrás [música] el eléctrico. El gasóleo pasa del tanque por bombas e inyectores a los cilindros. se quema en los
+8:02
+8 minutos y 2 segundos
+cilindros y el motor diésel la convierte en giro del eje. El generador convierte el giro en corriente y los motores la
+8:09
+8 minutos y 9 segundos
+corriente en giro de las ruedas. Esta cadena de transformaciones parece ineficiente, ya que en cada etapa se pierde energía, pero este sistema tiene
+8:18
+8 minutos y 18 segundos
+una gran ventaja y es que ahorra combustible. El régimen diesésel ya no sigue la velocidad de las ruedas.
+8:25
+8 minutos y 25 segundos
+[música]
+8:25
+8 minutos y 25 segundos
+El diesésel puede funcionar a las revoluciones en las que cada gota de combustible rinde más y regula la velocidad variando la corriente de los
+8:33
+8 minutos y 33 segundos
+motores. Cuando el tren empieza a moverse, las ruedas apenas giran, pero los motores ya tiran con enorme fuerza.
+8:40
+8 minutos y 40 segundos
+La transmisión mecánica tendría que soportar miles de toneladas a sus espaldas. El consumo permite calcular cuánta energía del diésel llega a las
+8:49
+8 minutos y 49 segundos
+ruedas. Más de un tercio de la energía del combustible mueve la locomotora diésel. El resto se disipa en radiadores
+8:56
+8 minutos y 56 segundos
+y escape, como en todo motor de combustión interna. El sistema eléctrico le da a la locomotora otra ventaja que será útil más adelante en la ruta.
+9:05
+9 minutos y 5 segundos
+[música] El tren afronta una larga subida y una locomotora diésel no basta.
+9:10
+9 minutos y 10 segundos
+En la larga subida, la palanca vuelve de nuevo a las últimas posiciones. El consumo vuelve a acercarse a 800 L porh.
+9:18
+9 minutos y 18 segundos
+2 horas de este ascenso consumen cerca de 1600 L. Se consume lo mismo en unas 5 horas de marcha tranquila en llano. Una
+9:26
+9 minutos y 26 segundos
+locomotora diésel no puede subir sola una carga tan pesada. Por eso al frente de un tren pesado suele haber dos, tres y a veces cuatro locomotoras diésel.
+9:36
+9 minutos y 36 segundos
+Cada una tiene su tanque y todas consumen combustible a la vez, pero también comparten el trabajo. Así que cada tanque de combustible dura más.
+9:44
+9 minutos y 44 segundos
+Algunas locomotoras diesel van en medio o al final del tren, no delante. Hay un solo maquinista. Va en la primera
+9:52
+9 minutos y 52 segundos
+locomotora diesésel y controla las demás por radio. Este sistema de control de la empresa Waptech se denomina Locotrol. La
+9:59
+9 minutos y 59 segundos
+locomotora diésel central empuja y tira de sus vagones sin arrastrarlos por el tren. Según el fabricante, esta
+10:06
+10 minutos y 6 segundos
+disposición ahorra entre 4 y 6% de combustible. Más de 20,000 sistemas de este tipo funcionan en 17 países. La
+10:15
+10 minutos y 15 segundos
+empresa minera BHP en Australia puso de manifiesto los límites de este método.
+10:20
+10 minutos y 20 segundos
+El 21 de junio de 2001, la empresa puso en marcha un tren récord cargado de mineral. El tren tenía 682 vagones. El tren de carga se extendía más de 7 km.
+10:32
+10 minutos y 32 segundos
+Pesaba 99,732 toneladas. Eso pesan juntos más de 500 locomotoras diésel como la nuestra. Lo
+10:41
+10 minutos y 41 segundos
+arrastraban ocho locomotoras diésel distribuidas por todo el tren. Entre locomotoras diesésel había cerca de 1 km
+10:48
+10 minutos y 48 segundos
+de vagones de mineral. Las órdenes de la locomotora principal llegaban por radio a las demás mediante lootrol. Un
+10:55
+10 minutos y 55 segundos
+maquinista controlaba todo el tren desde la locomotora diésel delantera. Cubrió los 275 km hasta Portland en casi 5
+11:04
+11 minutos y 4 segundos
+horas y media. El libro Guinness de los Records lo registró como el tren de carga más pesado. Cada locomotora diésel
+11:11
+11 minutos y 11 segundos
+transportó ese día unas 12,500 toneladas. Un tren de mineral de esta empresa lleva unas 38,000 toneladas.
+11:19
+11 minutos y 19 segundos
+Arrastran cuatro locomotoras diésel, unas 900 toneladas cada una. Tras el puerto empieza el tramo más favorable
+11:27
+11 minutos y 27 segundos
+para el depósito, una larga bajada. En la bajada, miles de toneladas aceleran solas y hay que frenar continuamente el
+11:34
+11 minutos y 34 segundos
+tren. Los frenos de zapatarían mucho y se desgastarían en una bajada larga.
+11:40
+11 minutos y 40 segundos
+Aquí sirve el esquema eléctrico de la locomotora diésel. El maquinista activa el freno eléctrico, que también se conoce como freno dinámico. Los motores
+11:48
+11 minutos y 48 segundos
+de tracción dejan de impulsar y pasan a funcionar como generadores. Las ruedas hacen girar los motores que generan
+11:55
+11 minutos y 55 segundos
+corriente y frenan así todo el tren. La corriente va a las rejillas de resistencias del techo. Ahí la energía
+12:02
+12 minutos y 2 segundos
+del tren en movimiento se transforma en calor y los ventiladores lo expulsan al aire. En bajada, el diésel no necesita
+12:10
+12 minutos y 10 segundos
+arrastrar el tren y el maquinista no toca la tracción. El indicador del tanque va más lento en un largo descenso
+12:16
+12 minutos y 16 segundos
+que en marcha. En este caso, las zapatas de freno casi no trabajan ni se desgastan. El freno eléctrico mantiene
+12:23
+12 minutos y 23 segundos
+una velocidad constante en bajada sin usar zapatas. El tren no frena a tirones ni pierde velocidad que después tendría
+12:31
+12 minutos y 31 segundos
+que recuperar. Una locomotora diesésel común no conserva energía al bajar, no tiene donde almacenarla. La energía de
+12:38
+12 minutos y 38 segundos
+miles de toneladas se va en el aire caliente sobre el techo. Tras el descenso, el tren entra en vía única y el despachador lo mete en un apartadero.
+12:47
+12 minutos y 47 segundos
+Un apartadero es una vía lateral corta donde los trenes se dejan pasar. El tren que viene de frente puede retrasarse y
+12:55
+12 minutos y 55 segundos
+la espera prolongarse horas. El motor diésel en ralentí consume poco, entre 11 y 19 L porh. La Agencia de Protección
+13:03
+13 minutos y 3 segundos
+Ambiental de Estados Unidos da estas cifras. En un día parado se consumen entre 270 y 450 L. El cálculo estima
+13:12
+13 minutos y 12 segundos
+hasta $300 diarios al ralentí por locomotora diésel. En la vía principal, cientos de locomotoras diesésel esperan
+13:20
+13 minutos y 20 segundos
+en apartaderos y depósitos. Durante años, en esas paradas casi nunca apagaban los motores. En invierno podían dejarlas días con el diésel en marcha.
+13:29
+13 minutos y 29 segundos
+La causa estaba en la refrigeración del motor diésel. En muchas locomotoras diesésel circula agua pura sin anticongelante. El anticongelante en el
+13:37
+13 minutos y 37 segundos
+aceite puede destruir un gran motor diesésel. Además, el agua enfría mejor y permite radiadores casi una quinta parte
+13:45
+13 minutos y 45 segundos
+más pequeños, pero el agua se congela y un motor diésel apagado podía agrietar el bloque. La elección era sencilla,
+13:53
+13 minutos y 53 segundos
+drenar el agua o mantener el motor en marcha. Nadie quería vaciar y rellenar agua en cada parada, así que dejaban los
+14:00
+14 minutos
+motores diésel en marcha. Las locomotoras diésel modernas cuentan con parada y arranque automáticos. Si la locomotora queda parada, el sistema
+14:09
+14 minutos y 9 segundos
+apaga el motor diésel. El sistema rearranca el motor si se enfría el agua, se agotan las baterías o cae la presión de freno. Según ecólogos
+14:17
+14 minutos y 17 segundos
+estadounidenses, este sistema reduce a la mitad del ralentí de la locomotora diésel. Pasó el tren de frente, se abrió la señal y el tren reanuda la marcha.
+14:27
+14 minutos y 27 segundos
+Ahora importa cómo conducirán el tren para ahorrar combustible. Un maquinista acelera bruscamente y frena [música] tarde. Otro conduce el tren con
+14:35
+14 minutos y 35 segundos
+suavidad. Con miles de toneladas, esta diferencia de conducción aumenta notablemente el consumo. Por [carraspeo] eso, muchos trenes diésel tienen un
+14:44
+14 minutos y 44 segundos
+piloto automático que ahorra combustible. El sistema de Wabtech llamado Trip Optimizer conoce el perfil de la vía en todo el trayecto. [música]
+14:53
+14 minutos y 53 segundos
+Tiene en cuenta el peso y la longitud del tren y cada subida y bajada del trayecto. [música] El ordenador mueve solo la palanca de tracción y activa el
+15:01
+15 minutos y 1 segundo
+freno eléctrico. El maquinista vigila la vía y puede tomar el control en cualquier momento. Union Pacific compara estos sistemas con el control de crucero
+15:10
+15 minutos y 10 segundos
+de un auto. Solo este control de crucero se anticipa decenas de kilómetros y recuerda cada pendiente. La Agencia
+15:17
+15 minutos y 17 segundos
+Ambiental de Estados Unidos confirmó el ahorro de un 10%. Según el fabricante, 12,000 locomotoras diesésel con este
+15:25
+15 minutos y 25 segundos
+sistema ahorraron casi 3,000 millones de litros. Supera las tres cuartas partes del consumo anual de Union Pacific. El
+15:32
+15 minutos y 32 segundos
+otro sistema líder de New York Airbreak ahorra en promedio entre 5 y 6%.
+15:38
+15 minutos y 38 segundos
+[música] En una ruta con trenes de carbón cargados, el ahorro llegaba al 20%. [música]
+15:44
+15 minutos y 44 segundos
+El 10% de nuestro tanque equivale a unos 100 L. [música] Según el cálculo, son unos 150 km más sin repostar. En dinero
+15:54
+15 minutos y 54 segundos
+son unos $1,300 por cada tanque. Ya llevamos más de 1000 km y el indicador del depósito marca los últimos miles de
+16:02
+16 minutos y 2 segundos
+litros. Los ferrocarriles no esperan a que el tanque se vacíe. [música] Según los ferroviarios, la tripulación avisa cuando quedan menos de 3800 L en
+16:12
+16 minutos y 12 segundos
+el tanque. A menudo se reposta el tanque en cuanto es posible, sin esperar a que se vacíe. Y el tren de carga también
+16:19
+16 minutos y 19 segundos
+tiene una buena oportunidad, incluso sin repostar. Los maquinistas trabajan horas limitadas y se relevan durante el trayecto. El tren igual para por relevo
+16:28
+16 minutos y 28 segundos
+de tripulación, revisión de vagones o estación grande. En esos minutos abastecen de combustible la locomotora.
+16:35
+16 minutos y 35 segundos
+El repostaje se programa donde el tren ya para relevar a la tripulación.
+16:40
+16 minutos y 40 segundos
+[música] Así, una sola parada resuelve varias tareas a la vez y evita una parada innecesaria. En los grandes centros ferroviarios hay zonas de
+16:48
+16 minutos y 48 segundos
+repostaje con bombas potentes. [música] El tanque se llena en minutos mientras la nueva cuadrilla recibe el tren. Hay
+16:55
+16 minutos y 55 segundos
+un método aún más sencillo que no requiere acercar la locomotora a la bomba. El combustible [música] llega a la locomotora en un camión cisterna
+17:03
+17 minutos y 3 segundos
+común. El camión cisterna se acerca al tren y un trabajador lleva la manguera al depósito. Union Pacific encarga
+17:10
+17 minutos y 10 segundos
+suministros de este tipo de entre 750 y 15,000 L cada vez. La locomotora no tiene que desacoplarse, desplazarse ni
+17:19
+17 minutos y 19 segundos
+hacer cola. Desde fuera parece que el tren solo cambió de equipo y siguió su camino. [música] Casi nunca se ve a un tren de mercancías detenerse para
+17:27
+17 minutos y 27 segundos
+repostar en un paso a nivel. El [música] tren se detiene por otros motivos y aprovecha para repostar. A veces dicen que las locomotoras diesésel se
+17:35
+17 minutos y 35 segundos
+reabastecen [música] en marcha, pero no es cierto. Antes, en marcha, las locomotoras solo tomaban agua de canaletas [música] entre raíes. En las
+17:43
+17 minutos y 43 segundos
+rutas más remotas, el repostaje se hace donde el tren debe parar. De todos modos, el tren de pasajeros Indian Pacific atraviesa toda Australia, de un
+17:53
+17 minutos y 53 segundos
+océano hasta el otro. En la llanura de Nullerbor, el Indian Pacific para [música] en Cook. Allí el tren carga
+17:59
+17 minutos y 59 segundos
+agua y si hace falta combustible. Hasta Gasta hay más de 800 km. Casi no hay gente alrededor y la estación existe por los trenes que atraviesan el desierto.
+18:10
+18 minutos y 10 segundos
+[música] Aquí surge una pregunta sencilla que casi todo el mundo se hace.
+18:14
+18 minutos y 14 segundos
+Si repostar incomoda, ¿por qué no instalar un depósito del doble de capacidad? El principal obstáculo es la locomotora diesésel. El depósito cuelga
+18:23
+18 minutos y 23 segundos
+entre los bogies y [música] no se puede alargar. No se puede bajar más el depósito. Abajo casi no queda espacio hasta los rieles. [música] También hay
+18:31
+18 minutos y 31 segundos
+un límite de peso. ¿Cuántas toneladas puede ejercer sobre la vía cada [música] eje? La locomotora pesa casi 200 toneladas. Combustible extra carga vías
+18:40
+18 minutos y 40 segundos
+y puentes. [música] La tercera causa, menos evidente está relacionada con el combustible. En cada viaje, la locomotora quema unas 12 toneladas de
+18:49
+18 minutos y 49 segundos
+diésel y pesa menos. Y la adherencia de las ruedas al riel depende del peso que soportan. A mayor depósito, más se
+18:56
+18 minutos y 56 segundos
+aligera la locomotora al final de ruta y más pátina [música] en las cuestas. Aún así, los ferrocarriles intentaron prescindir del depósito y un intento fue
+19:05
+19 minutos y 5 segundos
+muy revelador. Ya conocían el vagón cisterna de combustible tras la locomotora. En los años 50 y 60, Union
+19:12
+19 minutos y 12 segundos
+Pacific operaba locomotoras con turbinas de gas. La turbina consumía mucho y cada locomotora llevaba detrás un tanque de
+19:20
+19 minutos y 20 segundos
+casi 90,000 L de fuelóleo. [música] En 1996, Union Pacific retomó esta idea en sus
+19:27
+19 minutos y 27 segundos
+nuevas locomotoras diesel. La empresa puso un tanque de combustible entre dos nuevos locomotores General Electric. En
+19:34
+19 minutos y 34 segundos
+una cisterna como esta cabían más de 70,000 L, casi cuatro de nuestros depósitos llenos. Cuatro cisternas así
+19:42
+19 minutos y 42 segundos
+llevaban trenes de carbón desde la cuenca del río Powder. Wyome. Cada cisterna recorría unos 145,000
+19:49
+19 minutos y 49 segundos
+km al año. Menos repostajes implicaban menos paradas y en teoría las cuentas salían bien. Dos años después el ensayo
+19:57
+19 minutos y 57 segundos
+terminó al ceder los bastidores de las cisternas. [música] En el año 2000 retiraron estos tanques de los trenes.
+20:03
+20 minutos y 3 segundos
+Un vagón cisterna adicional implica más acoplamientos, mangueras y otra máquina en cada inspección. Y también hay que arrastrar su peso en cada subida
+20:12
+20 minutos y 12 segundos
+consumiendo ese mismo combustible. Más tarde, otra ferroviaria BNSF probó locomotoras diesésel que usaban gas
+20:19
+20 minutos y 19 segundos
+natural licuado. El gas se transportaba en vagones cisterna refrigerados de unos 75,000 L cada uno. Una empresa construyó
+20:28
+20 minutos y 28 segundos
+[música] un equipo de pruebas EMD y el otro lo fabricó General Electric. Las pruebas se realizaron entre 2013 y 2017.
+20:36
+20 minutos y 36 segundos
+Estas cisternas nunca se usaron con regularidad. El depósito bajo el bastidor superó ambas pruebas. [música] Simple. Se reposta casi en cualquier
+20:45
+20 minutos y 45 segundos
+sitio, incluso desde cisterna junto a la vía. A veces el cálculo falla y el combustible se acaba en el camino. El 13
+20:52
+20 minutos y 52 segundos
+de mayo de 2004, un tren de mercancías de la compañía CSX se detuvo. A eso de las 6, [música] su locomotora diésel se
+21:00
+21 minutos
+quedó sin combustible cerca de Fairfield, Ohio. El tren de carga, al detenerse, bloqueó dos pasos a nivel de la ciudad. [música] Desde Cincinnati
+21:08
+21 minutos y 8 segundos
+enviaron otra locomotora diésel que llevó el tren a destino. [música] En agosto de 2008, un tren de pasajeros de Los Ángeles a San Diego se quedó sin
+21:17
+21 minutos y 17 segundos
+combustible. El tren se detuvo a unos 24 km del centro de San Diego y lo empujaron hasta la estación. [música]
+21:24
+21 minutos y 24 segundos
+Una representante de Amtrck reconoció que esto ocurre de vez en cuando en esta ruta ferroviaria. Ambas [música] historias fueron noticia. Los trenes de
+21:32
+21 minutos y 32 segundos
+carga y pasajeros rara vez se detienen así. En vez de llevar bidones, es más fácil enviar otro tren con el tanque
+21:39
+21 minutos y 39 segundos
+lleno. Hay trenes a los que esta parada no amenaza [música] en absoluto. La locomotora eléctrica no tiene depósito, toma energía del cable mientras circula.
+21:49
+21 minutos y 49 segundos
+La eléctrica no lleva 15 toneladas de combustible [música] ni se aligera en ruta. La adherencia de la locomotora al carril es igual al inicio y al final del
+21:57
+21 minutos y 57 segundos
+[música] viaje. Según la Agencia Internacional de la Energía, la mitad del transporte mundial de mercancías es eléctrico. En pasajeros la
+22:06
+22 minutos y 6 segundos
+electrificación es aún mayor, cerca de tres cuartas partes. [música] En Norteamérica, casi toda carga va en trenes diésel con tanque bajo bastidor.
+22:14
+22 minutos y 14 segundos
+El cable se tiende a lo largo de toda la vía y se construyen subestaciones para él. Cada kilómetro es caro. La catenaria compensa donde hay muchos trenes
+22:23
+22 minutos y 23 segundos
+[música] y el depósito ayuda en las enormes distancias vacías. Así, el repostaje de locomotoras diesésel [música] se volvió casi imperceptible.
+22:31
+22 minutos y 31 segundos
+El tren hipotético se detiene para el relevo. [música] Una cisterna se acerca a la vía. El indicador del tanque marca
+22:37
+22 minutos y 37 segundos
+unos 3,800 L. Quedan atrás cerca de 1500 km. la llanura, [música] la subida, la bajada y una larga parada en un
+22:46
+22 minutos y 46 segundos
+apartadero. A plena potencia, este tanque duraría menos de un día completo.
+22:50
+22 minutos y 50 segundos
+Las ruedas de acero, el sistema [música] eléctrico y el ordenador junto al mando hicieron durar el combustible varios días. Cada tonelada de carga recorrió
+22:59
+22 minutos y 59 segundos
+cerca de 200 km con1 L. Al recibir el tren, la nueva cuadrilla ya suelta la manguera del tanque. [música] El
+23:06
+23 minutos y 6 segundos
+contador vuelve a marcar 18,170 L. El tren sigue su marcha y, visto desde fuera, vuelve a parecer que nunca reposta.
+23:15
+23 minutos y 15 segundos
+[música]
+23:15
+23 minutos y 15 segundos
+El combustible no es infinito. El ferrocarril reposta la locomotora sin que nadie note el proceso.
+Build with UOB
+Patrocinado
+uob.com.sg
+Learn more
+Grow your savings with up to 2.10% p.a.
+Earn up to 2.10% a year on S$50k for 188 days. Insured up to S$100k by SDIC.
+Patrocinado
+OCBC
+Learn more
+50:31
+DB CARGO REVOLUCIONA: Vectron - Eficiencia y Sostenibilidad en la Red Ferroviaria Europea | WELT
+WELT Documentación
+458 K
+hace 2 a
+21:14
+Los Portacontenedores Más Grandes de China. ¿Cómo Transportan Miles de Contenedores?
+Pulse of Science
+306 K
+hace 1 m
+24:19
+Un Hombre Pasó 133 Días Solo En Una Balsa En Medio Del Océano. ¿Cómo Bebía, Comía Y Dormía?
+Pulse of Science
+1,5 M
+hace 7 d
+36:50
+Nuevo
+HEINZ EL IMPERIO DE LA KETCHUP Así Funciona 🍅
+Farwell Investor
+3,6 K
+hace 4 h
+38:08
+El Genio Olvidado Que Inventó El Tren | La Historia de Richard Trevithick
+GENIUM y TRAZA
+10 K
+hace 1 m
+36:21
+Nuevo
+Solo en una escuela japonesa abandonada en un pueblo fantasma (fui el único huésped)
+travelgeek
+279 K
+hace 2 d
+19:56
+¿Cómo Viven 25 Personas En El Portacontenedores Más Grande Del Mundo?
+Pulse of Science
+129 K
+hace 3 sem.
+36:37
+Nuevo
+¡Exingenieros de SpaceX Están Reinventando los Trenes de Carga de México! 🇲🇽
+Nacho Rey
+538
+hace 4 d
+50:35
+Nuevo
+Por qué pagan 4 millones por una locomotora nueva si reconstruirla cuesta la mitad
+Enfoque Producción
+28 K
+hace 3 d
+53:03
+Как Подводная Лодка 3 Месяца Не Всплывает
+Мир под капотом
+486 K
+hace 1 m
+1:12:28
+Así Es Como Los Pilotos De Aviones Pequeños De Alaska Sobreviven A Las Noches Heladas
+Фабрика документальных фильмов
+729 K
+hace 1 m
+Doblado
+50:02
+Сколько Топлива Сжигает Boeing 747 За Один Перелёт
+Мир под капотом
+779 K
+hace 2 sem.
+24:32
+Nuevo
+¿Por Qué Los Autobuses Tienen El Motor Atrás? Los Ingenieros No Lo Hicieron Por Casualidad
+Mecánica del Futuro
+490 K
+hace 5 d
+52:50
+DESIERTO DE ARIZONA | Las Mordeduras Mortales De Las Serpientes Más Venenosas | Documental Animal
+Ecos Salvajes
+856 K
+hace 2 m
+20:49
+Nuevo
+¿Por Qué Al Apretar Una Barra Maciza De Acero Se Abre Un Agujero En El Centro?
+Ingenio de Acero
+118 K
+hace 6 d
+27:32
+¿Por qué los trenes en Yakutia no se apagan durante todo el invierno a -60°C?
+Confines Del Saber
+113 K
+hace 3 sem.
+19:30
+Cómo dos hombres descendieron al fondo de la fosa de las Marianas en una esfera de acero
+KRONVEIL
+1,3 M
+hace 4 sem.
+Doblado
+1:02:19
+Qué Hay Debajo del Burj Khalifa (el Rascacielos Más Alto del Mundo)
+Наследие Земли
+717 K
+hace 8 d
+Doblado
+21:23
+¿Por Qué Los Camiones Americanos Tienen Trompa Larga Y Los Europeos Son Planos?
+Tecnología con Alex
+1 M
+hace 9 d
+33:05
+Cómo Se Forjan Las Cadenas De Ancla Gigantes De Los Buques | Por @Satisfyingtech116
+Quantum Makers
+y Satisfying Tech
+34 M
+hace 1 a
+Doblado
+ 
+ 
+ 
+ 

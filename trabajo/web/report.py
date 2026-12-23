@@ -1,0 +1,9 @@
+from parse import *
+for i in ids:
+ d=extracts(i);vd=d.get('videoDetails',{});print(i,vd.get('title',''),d['playabilityStatus'].get('status'),d['playabilityStatus'].get('reason',''));mf=d.get('microformat',{}).get('playerMicroformatRenderer',{}); print({k:v for k,v in mf.items() if k in {'lengthSeconds','viewCount','publishDate','likeCount','category','ownerChannelName','externalChannelId'}});print(vd.get('shortDescription','') if i!=ids[0] else '')
+ fl=d.get('streamingData',{}).get('adaptiveFormats',[]);print('Formats:',[(q.get('width'),q.get('height'),q.get('fps'),q.get('approxDurationMs')) for q in fl[:1]]);print('audio tracks', [(f['audioTrack']['id'], f['audioTrack']['displayName'],f['audioTrack'].get('audioIsDefault',None)) for f in fl if f.get('itag')==140 and f.get('audioTrack')][:55]); print('captions:', [(t['languageCode'],t['name']) for c in crawl(d,'captionTracks') for t in c]);print('storyboards ',[[p.split('#')[:7] for p in x.split('|')[1:]] for x in crawl(d.get('storyboards'),'spec')]);print('audio',list(crawl(d,'audioConfig'))[:1]);
+ j=extracts(i,'ytInitialData'); print('chaps',str(list(crawl(j,'chapterRenderer')))[:100]);print('ai:', [(q,x) for q in ['Altered or synthetic content','How this content was made','auto-dubbed','dubbed','synthetically','AI-generated','synthetic','contenido sintético','alterada','modified','captured with','artificial'] if (x:=json.dumps(j).lower().count(q.lower()))]);print()
+ch=extracts('ch_videos','ytInitialData');print('videos');
+for v in crawl(ch,'lockupViewModel'):
+ print(v.get('contentId'),v.get('metadata',{}).get('lockupMetadataViewModel',{}).get('title',{}).get('content'),[x['text']['content'] for p in crawl(v,'metadataParts') for x in p if 'text' in x], [x['text'] for x in crawl(v,'thumbnailBadgeViewModel') if 'text' in x]);
+print('channel',str(list(crawl(extracts('ch_about','ytInitialData'),'aboutChannelViewModel')))[:1200]);print(str(list(crawl(ch['header'],'accessibilityText')))[:900]);

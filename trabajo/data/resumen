@@ -1,0 +1,57 @@
+Pulso de la Ciencia
+const
+- 17 2026-12-21 12252 25:31 2 6 58 21 La Moto Más Rápida Del Mundo. ¿Cómo La C
+C 3 2026-12-18 1625609 23:25 2 7 73 21.12 ¿Cómo Recorre Una Locomotora Miles De Ki
+D 4 2026-12-15 1585295 24:19 2 6 91 20.91 Un Hombre Pasó 133 Días Solo En Una Bals
+A 1 2026-12-12 18495886 18:59 2 7 78 19.11 ¿Cómo Sobrevivió Un Hombre 159 Días En U
+- 16 2026-12-09 36453 23:31 2 8 70 20.27 Cómo Caen los Cosmonautas a la Tierra De
+- 5 2026-12-05 1028035 19:54 2 6 75 17.28 La Estación Más Fría De La Tierra. ¿Cómo
+- 15 2026-12-01 129640 19:56 2 7 69 17.54 ¿Cómo Viven 25 Personas En El Portaconte
+- 11 2026-11-26 351796 19:50 2 7 93 19.87 El Portacoches Más Grande Del Mundo. ¿Có
+- 13 2026-11-22 298032 19:19 2 7 57 19.91 El Tren Más Rápido De China: ¿Cómo Se Co
+- 6 2026-11-19 921352 19:36 2 7 97 17.48 El Avión Anfibio Más Grande Del Mundo Es
+- 9 2026-11-16 579093 19:06 2 7 55 17.33 8 Puentes Prodigio De China Que Ningún P
+B 2 2026-11-13 2717184 19:48 2 8 74 17.89 El Vuelo Más Largo De China. ¿Cómo Viven
+- 7 2026-11-10 904013 19:57 2 10 73 17.64 El Avión De Pasajeros Más Grande Del Mun
+- 14 2026-11-04 130795 20:21 2 12 59 17.52 El Autotrén Más Gigantesco del Planeta: 
+- 8 2026-11-02 612805 21:31 0 11 71 17.58 Las Máquinas Más Grandes de China. ¿De Q
+- 12 2026-10-30 305995 21:14 2 12 84 17.38 Los Portacontenedores Más Grandes de Chi
+- 10 2026-10-24 354983 21:44 2 7 69 0 El Barco Más Grande Sobre Colchón De Air
+inte False True True 0.8823529411764706 15
+como False True True 0.8235294117647058 14
+cifra False True True 0.5294117647058824 9
+mas False True True 0.7058823529411765 12
+idiomas 17 22 22 20.235294117647058 344
+s 1139 1197 1531 1263.5882352941176 21481
+letras 55 73 97 73.29411764705883 1246
+vistas 12252 579093 18495886 1769954.0 30089218
+nend 0 2 2 1.8823529411764706 32
+fuentes 6 7 12 7.9411764705882355 135
+desc_chars 1269 1490 2094 1629.4117647058824 27700
+subset 17 30089218 100.0 1197 1263.5882352941176 579093 21481
+subset 4 24423974 81.17 1296.5 1297.75 2171396.5 5191
+subset 13 5665244 18.83 1197 1253.076923076923 351796 16290
+subset 5 21755495 72.3 1411 1389 1585295 6945
+subset 12 8333723 27.7 1195.0 1211.3333333333333 467038.0 14536
+subset 11 25063443 83.3 1194 1273.2727272727273 579093 14006
+subset 6 5025775 16.7 1247.5 1245.8333333333333 483894.0 7475
+ddiff [3, 3, 3, 3, 4, 4, 5, 4, 3, 3, 3, 3, 6, 2, 3, 6] 16 3.625 3.0 Counter({3: 9, 4: 3, 6: 2, 5: 1, 2: 1})
+A share 61.47014521946034 6.807005340823441
+total top  [('C', 1405, 1404.682, 1385.178, 19.503999999999905, -19.22, -14.24, 21.12, 73, 7), ('D', 1459, 1458.799, 1439.285, 19.513999999999896, -18.97, -14, 20.91, 91, 6), ('A', 1139, 1138.716, 1119.185, 19.53099999999995, -19.44, -14.24, 19.11, 78, 7), ('B', 1188, 1187.466, 1167.624, 19.84199999999987, -18.99, -15, 17.89, 74, 8)]
+{'v': 'A', 'nseg': 149, 's': 1139, 'tokens': 3195, 'ppm': 168.31, 'oraciones': 236, 'pal_frase': 13.54, 'mediana': 14.0, 'p25': 11.0, 'p75': 16.0, 'preg': 6, 'dig': 110, 'segun': 16, 'pero': 9, 'porello': 2, 'musica': 39, 'ini': 74, 'cierre': 1085, 'cierredur': 54}
+cue Counter({'[música]': 39})
+prompts [('0:48', '¿Quién vigila el océano'), ('0:59', '¿De dónde sacar agua du'), ('5:07', '¿Por qué no echar el an'), ('18:05', '¿Cómo sobrevivió un hom')]
+minutos [[0, 60, 165.9, 165.9], [60, 120, 177.5, 177.5]] 157.7 182.0
+{'v': 'B', 'nseg': 151, 's': 1188, 'tokens': 3360, 'ppm': 169.7, 'oraciones': 263, 'pal_frase': 12.78, 'mediana': 13, 'p25': 11.0, 'p75': 15.0, 'preg': 2, 'dig': 59, 'segun': 15, 'pero': 9, 'porello': 10, 'musica': 89, 'ini': 85, 'cierre': 1121, 'cierredur': 67}
+cue Counter({'[música]': 89, '[carraspeo]': 1})
+prompts [('5:35', '¿Por qué'), ('8:51', '¿Dónde aterrizar si alg')]
+minutos [[0, 60, 169.2, 169.2], [60, 120, 165.1, 165.1]] 155.2 184.5
+{'v': 'C', 'nseg': 182, 's': 1405, 'tokens': 3705, 'ppm': 158.22, 'oraciones': 297, 'pal_frase': 12.47, 'mediana': 12, 'p25': 10.0, 'p75': 15.0, 'preg': 2, 'dig': 114, 'segun': 10, 'pero': 7, 'porello': 4, 'musica': 53, 'ini': 56, 'cierre': 1351, 'cierredur': 54}
+cue Counter({'[música]': 53, '[carraspeo]': 1})
+prompts [('18:14', '¿por qué no instalar un'), ('18:31', '¿Cuántas toneladas pued')]
+minutos [[0, 60, 171.9, 171.9], [60, 120, 130.1, 130.1]] 130.1 173.7
+{'v': 'D', 'nseg': 191, 's': 1459, 'tokens': 4154, 'ppm': 170.83, 'oraciones': 325, 'pal_frase': 12.78, 'mediana': 13, 'p25': 10.0, 'p75': 15.0, 'preg': 7, 'dig': 82, 'segun': 16, 'pero': 25, 'porello': 2, 'musica': 47, 'ini': 60, 'cierre': 1409, 'cierredur': 50}
+cue Counter({'[música]': 47, '[carraspeo]': 1})
+prompts [('0:45', '¿de dónde obtuvo agua u'), ('0:52', '¿de qué se alimentó cua'), ('6:53', '¿Cómo sobrevivir en esa'), ('12:16', '¿Por qué no basta con'), ('15:00', '¿Cómo puede alguien'), ('23:29', '¿qué salvó al marinero ')]
+minutos [[0, 60, 182.0, 182.0], [60, 120, 156.4, 156.4]] 150.4 188.5
+tot 14414 166.6037372375265 169.005 1121

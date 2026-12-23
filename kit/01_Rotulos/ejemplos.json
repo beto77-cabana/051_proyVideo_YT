@@ -1,0 +1,10 @@
+{
+  "duracion": 20,
+  "rotulos": [
+    {"tipo":"lugar",  "in":0.15,"out":3.95, "texto":"Esclusas de Gatún", "pais":"Panamá"},
+    {"tipo":"nombre", "in":4.15,"out":7.95, "texto":"Lago Gatún", "linea":true},
+    {"tipo":"cifra",  "in":8.15,"out":11.95, "desde":0,"valor":26,"unidad":"metros", "conteo":0.8},
+    {"tipo":"mixto",  "in":12.15,"out":15.95,"valor":3,"texto":"escalones"},
+    {"tipo":"fecha",  "in":16.15,"out":19.95,"texto":"15.08.1914","entrada":0.78}
+  ]
+}

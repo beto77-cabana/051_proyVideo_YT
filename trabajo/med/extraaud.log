@@ -1,0 +1,24 @@
+Aboat 99.033 136.167 1111 29.892645045181084 0.1 [854.]
+  s,m -41.51 -16.68
+pitch 75 330 pctvoiced 0.5762429095762429 range: [ 89.4   95.15 114.75 141.69 174.23 213.47 232.29] halftones 13.99
+ ebu I:         -13.7 LUFS     Threshold: -24.0 LUFS    Loudness range:     LRA:         3.0 LU     Threshold: -34.1 LUFS     LRA low:   -15.5 LUFS     LRA high:  -12.4 LUFS    True peak:     Peak:       -1.3 dBFS
+Amap 42.033 59.933 538 30.000557631182737 0.0333 [854.]
+  s,m -49.3 -18.19
+pitch 75 330 pctvoiced 0.5639363582793164 range: [ 84.25  89.74 102.53 121.23 154.74 182.22 196.24] halftones 12.26
+ ebu I:         -15.6 LUFS     Threshold: -25.8 LUFS    Loudness range:     LRA:         2.9 LU     Threshold: -35.9 LUFS     LRA low:   -17.3 LUFS     LRA high:  -14.4 LUFS    True peak:     Peak:       -1.4 dBFS
+Bair 270.033 303.333 998 29.940299402994068 0.0667 [854.]
+  s,m -46.31 -17.83
+pitch 75 330 pctvoiced 0.5118451785118452 range: [ 84.45  93.6  109.63 135.68 159.84 203.3  223.83] halftones 13.43
+ ebu I:         -15.0 LUFS     Threshold: -25.1 LUFS    Loudness range:     LRA:         2.4 LU     Threshold: -35.1 LUFS     LRA low:   -16.2 LUFS     LRA high:  -13.8 LUFS    True peak:     Peak:       -1.7 dBFS
+Bfinal 1153.033 1182.533 886 30.000338604273185 0.0333 [854.]
+  s,m -47.79 -18.18
+pitch 75 330 pctvoiced 0.5315843976527442 range: [ 89.49  96.86 111.63 130.93 163.32 200.23 217.49] halftones 12.57
+ ebu I:         -15.0 LUFS     Threshold: -25.5 LUFS    Loudness range:     LRA:         2.9 LU     Threshold: -35.4 LUFS     LRA low:   -16.9 LUFS     LRA high:  -14.1 LUFS    True peak:     Peak:       -2.4 dBFS
+Dfinal 1424.033 1458.767 1043 30.000287922226452 0.0333 [854.]
+  s,m -44.1 -17.15
+pitch 75 330 pctvoiced 0.5829162495829162 range: [ 87.63  95.81 108.06 129.32 150.24 191.08 217.71] halftones 11.95
+ ebu I:         -14.2 LUFS     Threshold: -24.5 LUFS    Loudness range:     LRA:         3.7 LU     Threshold: -34.5 LUFS     LRA low:   -16.5 LUFS     LRA high:  -12.9 LUFS    True peak:     Peak:       -1.5 dBFS
+Drain 820.033 853.367 1001 30.000300002999992 0.0333 [854.]
+  s,m -44.68 -17.08
+pitch 75 330 pctvoiced 0.5799132465799133 range: [ 83.47  92.04 108.97 131.67 163.11 199.5  216.71] halftones 13.39
+ ebu I:         -14.2 LUFS     Threshold: -24.4 LUFS    Loudness range:     LRA:         3.1 LU     Threshold: -34.5 LUFS     LRA low:   -16.2 LUFS     LRA high:  -13.1 LUFS    True peak:     Peak:       -1.2 dBFS
